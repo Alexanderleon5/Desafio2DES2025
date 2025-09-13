@@ -1,0 +1,6 @@
+@Desafio2DES2025_HostAddress = http://localhost:5115
+
+GET {{Desafio2DES2025_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
